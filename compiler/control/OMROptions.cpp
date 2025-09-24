@@ -3331,7 +3331,7 @@ void OMR::Options::jitPreProcess()
     _bigCalleeScorchingOptThreshold = 800;
 #if defined(TR_HOST_S390)
     _inlinerVeryLargeCompiledMethodThreshold = 230;
-#elif defined(TR_HOST_X86)
+#elif (defined(TR_HOST_X86) || defined(TR_HOST_ARM64))
     _inlinerVeryLargeCompiledMethodThreshold = 150;
 #elif defined(TR_HOST_POWER)
     _inlinerVeryLargeCompiledMethodThreshold = 210;
