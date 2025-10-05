@@ -3421,8 +3421,8 @@ void OMR::Options::jitPreProcess()
             self()->setOption(TR_DisableZ16);
         }
 
-#if defined(TR_HOST_X86) || defined(TR_HOST_S390) || defined(TR_HOST_ARM64)
-        // Dual TLH disabled by default on X, Z, and AArch64
+#if defined(TR_HOST_X86) || defined(TR_HOST_S390)
+        // Dual TLH disabled by default on X and Z
         self()->setOption(TR_DisableDualTLH);
 #endif
 
